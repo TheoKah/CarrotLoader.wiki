@@ -19,5 +19,5 @@ This will unload the 3x3 previously loaded
 #### List and see chunks
 
 The `/chunklist` command will display the location of chunks being loaded
-Using `/chunksee` you can spawn particules in the loaded area
+Using `/chunksee` you can spawn particles in the loaded area
 
